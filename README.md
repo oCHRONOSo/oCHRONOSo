@@ -49,12 +49,6 @@ Always learning, always improving.
 
 ---
 
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=oCHRONOSo&theme=onedark&no-frame=true&margin-w=6)
-
----
-
 ## 🌱 Open Source
 
 - Learning how to contribute effectively to open-source projects  
